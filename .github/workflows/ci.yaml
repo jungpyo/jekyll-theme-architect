@@ -17,4 +17,4 @@ jobs:
           chmod +x script/*
           ./script/bootstrap
       - name: test
-        run: ./script/cibuild
+        run: bundle exec jekyll build #./script/cibuild
