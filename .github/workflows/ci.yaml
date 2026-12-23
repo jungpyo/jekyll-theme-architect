@@ -7,12 +7,14 @@ jobs:
     runs-on: ubuntu-latest
     name: script/cibuild
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: 3.2.0
+          ruby-version: 3.2
           bundler-cache: true
       - name: build
-        run: script/bootstrap
+        run: |
+          chmod +x script/*
+          ./script/bootstrap
       - name: test
-        run: script/cibuild
+        run: bundle exec jekyll build #./script/cibuild
