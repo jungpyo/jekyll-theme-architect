@@ -13,8 +13,8 @@ jobs:
           ruby-version: 3.2
           bundler-cache: true
       - name: build
-        run: script/bootstrap
-      - name: test
         run: |
-          chmod +x script/cibuild
-          ./script/cibuild
+          chmod +x script/*
+          ./script/bootstrap
+      - name: test
+        run: ./script/cibuild
