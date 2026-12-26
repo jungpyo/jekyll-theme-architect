@@ -1,8 +1,0 @@
-remote_theme: pages-themes/architect@v0.2.0
-plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
-title: JP's 기술 블로그
-description: Architect 테마를 적용한 블로그입니다.
-show_downloads: true
-url: "https://github.io"
-baseurl: "/blog"
